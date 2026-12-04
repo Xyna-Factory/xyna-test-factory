@@ -16,4 +16,4 @@
  * - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
  */
 export const TestFactoryName = 'Test Factory';
-export const TestFactoryVersion = '2.5.1';
+export const TestFactoryVersion = '2.5.2';
